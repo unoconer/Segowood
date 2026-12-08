@@ -40,10 +40,10 @@ export default {
      */
     locationType: 'office',
     address: {
-      streetAddress: null, // TODO: full address to be provided
-      addressLocality: 'Salt Lake City',
+      streetAddress: '2480 S Main St #216',
+      addressLocality: 'South Salt Lake',
       addressRegion: 'UT',
-      postalCode: null,
+      postalCode: '84115',
       addressCountry: 'US',
     },
     geo: null, // real coordinates of the office only
