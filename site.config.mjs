@@ -15,7 +15,7 @@
 export default {
   site: {
     url: 'https://segowood.kevin-c4h.workers.dev', // no trailing slash — confirm after first Cloudflare deploy
-    googleSiteVerification: null, // Search Console HTML-tag "content" value
+    googleSiteVerification: 'MdsahjUOOxBH5__BbD_Wpw3UWXazQHYXAKUF_WH_BYTo', // Search Console HTML-tag "content" value
     locale: 'en_US',
     language: 'en-US',
   },
